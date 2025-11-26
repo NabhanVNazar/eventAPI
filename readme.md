@@ -4,7 +4,7 @@
 3.**npm start server.js or node server.js**
 
 
-# api url : 
+# api url : https://eventapi-7bii.onrender.com
 
 # Endpoints details
 
